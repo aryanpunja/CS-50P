@@ -10,8 +10,6 @@ This repository is a public record of my own work. It is not meant to be copied,
 | --- | --- | --- |
 | 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein |
 
-New weeks and problems are added as I finish them.
-
 ## Structure
 
 ```
