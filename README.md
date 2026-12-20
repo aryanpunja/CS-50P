@@ -8,7 +8,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 
 | Week | Topic | Problems |
 | --- | --- | --- |
-| 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein |
+| 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein, Tip Calculator|
 
 ## Structure
 
