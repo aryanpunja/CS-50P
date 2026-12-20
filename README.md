@@ -18,3 +18,34 @@ New weeks and problems are added as I finish them.
 CS-50P/
     README.md
     week-0/
+        indoor-voice/
+            indoor.py
+        playback-speed/
+            playback.py
+```
+
+Each problem has its own folder inside its week. Folder and file names are lowercase, with hyphens instead of spaces.
+
+## Running a solution
+
+Solutions run from the repository root:
+
+```
+python3 week-0/indoor-voice/indoor.py
+```
+
+## Conventions
+
+- Python 3, four-space indentation, descriptive variable names.
+- Each solution is tested against the problem specification before it is committed.
+- Commit messages follow one pattern: Add Week N Problem solution.
+
+## Tools
+
+- Python 3
+- VS Code in GitHub Codespaces
+- check50 for CS50's automated checks
+
+## Course
+
+CS50P: CS50's Introduction to Programming with Python, Harvard University. https://cs50.harvard.edu/python/
