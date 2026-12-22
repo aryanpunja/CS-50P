@@ -8,7 +8,8 @@ This repository is a public record of my own work. It is not meant to be copied,
 
 | Week | Topic | Problems |
 | --- | --- | --- |
-| 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein, Tip Calculator|
+| 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein, Tip Calculator |
+| 1 | Conditionals | Deep Thought |
 
 ## Structure
 
@@ -20,6 +21,15 @@ CS-50P/
             indoor.py
         playback-speed/
             playback.py
+        making-faces/
+            faces.py
+        einstein/
+            einstein.py
+        tip-calculator/
+            tip.py
+    week-1/
+        deep-thought/
+            deep.py
 ```
 
 Each problem has its own folder inside its week. Folder and file names are lowercase, with hyphens instead of spaces.
