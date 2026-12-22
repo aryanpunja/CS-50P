@@ -9,7 +9,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | Week | Topic | Problems |
 | --- | --- | --- |
 | 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein, Tip Calculator |
-| 1 | Conditionals | Deep Thought, Bank |
+| 1 | Conditionals | Deep Thought, Home Federal Savings Bank |
 
 ## Structure
 
@@ -30,7 +30,7 @@ CS-50P/
     week-1/
         deep-thought/
             deep.py
-        bank/
+        home-federal-savings-bank/
             bank.py
 ```
 
