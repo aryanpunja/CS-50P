@@ -9,7 +9,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | Week | Topic | Problems |
 | --- | --- | --- |
 | 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein, Tip Calculator |
-| 1 | Conditionals | Deep Thought, Home Federal Savings Bank, File Extensions, Math Interpreter |
+| 1 | Conditionals | Deep Thought, Home Federal Savings Bank, File Extensions, Math Interpreter, Meal Time |
 
 ## Structure
 
@@ -36,6 +36,8 @@ CS-50P/
             extensions.py
         math-interpreter/
             interpreter.py
+        meal-time/
+            meal.py
 ```
 
 Each problem has its own folder inside its week. Folder and file names are lowercase, with hyphens instead of spaces.
