@@ -1,4 +1,4 @@
-<img width="724" height="424" alt="image" src="https://github.com/user-attachments/assets/8e71fe40-d6b4-4f7c-8576-7de421da01b5" />
+<img width="362" height="212" alt="image" src="https://github.com/user-attachments/assets/8e71fe40-d6b4-4f7c-8576-7de421da01b5" />
 
 
 # CS50P Notes and Solutions
