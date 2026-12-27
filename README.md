@@ -10,7 +10,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | --- | --- | --- |
 | 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein, Tip Calculator |
 | 1 | Conditionals | Deep Thought, Home Federal Savings Bank, File Extensions, Math Interpreter, Meal Time |
-| 2 | Loops | Camel Case, Coke Machine |
+| 2 | Loops | Camel Case, Coke Machine, Just setting up my twttr |
 
 ## Structure
 
@@ -44,6 +44,8 @@ CS-50P/
             camel.py
         coke-machine/
             coke.py
+        just-setting-up-my-twttr/
+            twttr.py
 ```
 
 Each problem has its own folder inside its week. Folder and file names are lowercase, with hyphens instead of spaces.
