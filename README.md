@@ -4,6 +4,12 @@ My coursework for Harvard's CS50P: problem set solutions and study notes, organi
 
 This repository is a public record of my own work. It is not meant to be copied, in line with CS50's academic honesty policy.
 
+## Progress
+
+`████░░░░░░░░░░░░░░░░` **20%**
+
+2 of 10 weeks complete. Week 2 in progress (4 of 5 problems). Final project not started.
+
 ## Contents
 
 | Week | Topic | Problems |
