@@ -9,7 +9,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 
 ## Progress
 
-![Course progress: 20%](assets/progress.svg)
+![Course progress: 30%](assets/progress.svg)
 
 ## Contents
 
@@ -17,7 +17,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 | --- | --- | --- |
 | 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein, Tip Calculator |
 | 1 | Conditionals | Deep Thought, Home Federal Savings Bank, File Extensions, Math Interpreter, Meal Time |
-| 2 | Loops | Camel Case, Coke Machine, Just setting up my twttr, Vanity Plates |
+| 2 | Loops | Camel Case, Coke Machine, Just setting up my twttr, Vanity Plates, Nutrition Facts |
 | 3 | Exceptions | |
 | 4 | Libraries | |
 | 5 | Unit Tests | |
@@ -65,6 +65,8 @@ CS-50P/
             twttr.py
         vanity-plates/
             plates.py
+        nutrition-facts/
+            nutrition.py
     week-3/
     week-4/
     week-5/
