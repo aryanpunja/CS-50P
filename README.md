@@ -6,9 +6,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 
 ## Progress
 
-`████░░░░░░░░░░░░░░░░` **20%**
-
-2 of 10 weeks complete. Week 2 in progress (4 of 5 problems). Final project not started.
+![Course progress: 20%](assets/progress.svg)
 
 ## Contents
 
@@ -30,6 +28,8 @@ This repository is a public record of my own work. It is not meant to be copied,
 ```
 CS-50P/
     README.md
+    assets/
+        progress.svg
     week-0/
         indoor-voice/
             indoor.py

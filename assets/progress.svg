@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="28" viewBox="0 0 600 28" role="img" aria-label="Course progress: 20%">
+  <defs>
+    <linearGradient id="fill" x1="0" x2="1">
+      <stop offset="0" stop-color="#2ea043"/>
+      <stop offset="1" stop-color="#56d364"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="7" width="536" height="14" rx="7" fill="#8b949e" fill-opacity="0.25"/>
+  <rect x="0" y="7" width="107" height="14" rx="7" fill="url(#fill)"/>
+  <text x="600" y="19" text-anchor="end" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#2ea043">20%</text>
+</svg>
