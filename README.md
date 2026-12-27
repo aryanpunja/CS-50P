@@ -11,6 +11,13 @@ This repository is a public record of my own work. It is not meant to be copied,
 | 0 | Functions, Variables | Indoor Voice, Playback Speed, Making Faces, Einstein, Tip Calculator |
 | 1 | Conditionals | Deep Thought, Home Federal Savings Bank, File Extensions, Math Interpreter, Meal Time |
 | 2 | Loops | Camel Case, Coke Machine, Just setting up my twttr, Vanity Plates |
+| 3 | Exceptions | |
+| 4 | Libraries | |
+| 5 | Unit Tests | |
+| 6 | File I/O | |
+| 7 | Regular Expressions | |
+| 8 | Object-Oriented Programming | |
+| 9 | Et Cetera | |
 
 ## Structure
 
@@ -48,6 +55,13 @@ CS-50P/
             twttr.py
         vanity-plates/
             plates.py
+    week-3/
+    week-4/
+    week-5/
+    week-6/
+    week-7/
+    week-8/
+    week-9/
 ```
 
 Each problem has its own folder inside its week. Folder and file names are lowercase, with hyphens instead of spaces.
