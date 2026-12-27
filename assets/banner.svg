@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-label="CS50P, Harvard University">
+  <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#a51c30"/><stop offset="1" stop-color="#4a0a14"/></linearGradient></defs>
+  <rect width="1000" height="180" rx="16" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"><circle cx="880" cy="90" r="40"/><circle cx="880" cy="90" r="75"/><circle cx="880" cy="90" r="112"/></g>
+  <text x="48" y="92" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">CS50P</text>
+  <text x="50" y="126" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" fill-opacity="0.85">Introduction to Programming with Python</text>
+  <text x="50" y="152" font-family="Georgia, Times New Roman, serif" font-size="17" letter-spacing="3" fill="#ffffff" fill-opacity="0.7">HARVARD UNIVERSITY</text>
+</svg>

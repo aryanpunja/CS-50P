@@ -1,3 +1,5 @@
+![CS50P, Harvard University](assets/banner.svg)
+
 # CS50P Notes and Solutions
 
 My coursework for Harvard's CS50P: problem set solutions and study notes, organized by week.
@@ -29,6 +31,7 @@ This repository is a public record of my own work. It is not meant to be copied,
 CS-50P/
     README.md
     assets/
+        banner.svg
         progress.svg
     week-0/
         indoor-voice/
